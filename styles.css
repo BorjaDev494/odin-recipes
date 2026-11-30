@@ -1,0 +1,59 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  min-height: 100vh;
+  border: 10px solid #433E0E;
+  background-color: #EDEEC0;
+}
+
+h1{
+  text-align: center;
+  background-color: #433E0E;
+  font-size:60px;
+  color: #EDEEC0;
+  padding: 0 0 0 0;
+  margin: 0 0 0 0;
+}
+
+h2{
+  text-align: center;
+  background-color: #433E0E;
+  font-size:40px;
+  color: #EDEEC0;
+  padding: 0 0 0 0;
+  margin: 0 0 0 0;
+}
+
+.page-btn-container{
+  text-align: center;
+}
+
+.page-btn {
+  display: inline-block; /* puts them side by side */
+  margin: 20px 15px;    /* spacing between buttons and when wrapping */
+  padding: 12px 18px;
+  background-color: #EA9010;
+  color: #433E0E;
+  text-decoration: none; /* removes underline */
+  font-weight: bold;
+  border-radius: 6px;
+  border: 3px solid #433E0E;
+}
+
+.page-btn:hover {
+  background-color: #EA9010aa; /* changes background color on hover */
+}
+
+img{
+  display: block;
+  margin: 16px auto; /* centers horizontally + adds top/bottom spacing */
+  max-width: 300px;
+  max-height: 300px; /* goes up to 300px by width or height, whichever comes first*/
+  width: auto;
+  height: auto; /* preserves initial proportions */
+}
