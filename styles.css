@@ -9,6 +9,8 @@ body{
   min-height: 100vh;
   border: 10px solid #433E0E;
   background-color: #EDEEC0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
 }
 
 h1{
@@ -27,6 +29,14 @@ h2{
   color: #EDEEC0;
   padding: 0 0 0 0;
   margin: 0 0 0 0;
+}
+
+ul, ol, p{
+  padding: 0 32px; /* restores indent for bullets and numbers */
+}
+
+li, p {
+  margin-bottom: 6px; /* optional: little breathing room between items */
 }
 
 .page-btn-container{
